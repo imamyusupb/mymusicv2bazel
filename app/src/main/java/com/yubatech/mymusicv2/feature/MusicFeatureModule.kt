@@ -1,0 +1,8 @@
+package com.yubatech.mymusicv2.feature
+
+import org.koin.androidx.viewmodel.dsl.viewModel
+import org.koin.dsl.module
+
+val musicFeatureModule = module {
+    viewModel{ MusicViewModel(get(), get()) }
+}
