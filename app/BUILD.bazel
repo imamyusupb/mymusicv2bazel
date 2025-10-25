@@ -1,0 +1,8 @@
+load("@rules_android//android:rules.bzl", "android_binary")
+
+android_binary(
+    name = "app",
+    manifest = "//app/src/main:AndroidManifest.xml",
+    manifest_values = {"applicationId": "com.yubatech.mymusicv2"},
+    deps = ["//app/src/main:lib"],
+)
