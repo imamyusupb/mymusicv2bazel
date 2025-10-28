@@ -1,8 +1,0 @@
-workspace(name = "my_music_bazel")
-
-load("@rules_android//android:rules.bzl", "android_sdk_repository")
-
-android_sdk_repository(
-    name = "androidsdk",
-    path = "/Users/fauzanmuhammad/Library/Android/sdk",  # Adjust to your SDK location
-)
